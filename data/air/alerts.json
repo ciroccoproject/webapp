@@ -1,0 +1,19 @@
+{
+  "stations": {
+    "AQMS1": {
+      "events_7d": {},
+      "latest": "2026-12-04T20:00Z",
+      "level": 0,
+      "level_time": "2026-12-04T20:00Z",
+      "stale_hours": 1.0
+    },
+    "AQMS2": {
+      "events_7d": {},
+      "latest": "2026-08-18T03:00Z",
+      "level": null,
+      "level_time": null,
+      "stale_hours": 2610.0
+    }
+  },
+  "updated": "2026-12-04T21:00Z"
+}

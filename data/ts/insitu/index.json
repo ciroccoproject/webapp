@@ -1,0 +1,78 @@
+{
+  "note": "QC-checked hourly means of CiROCCO sensors (interval ending at `time`)",
+  "stations": [
+    {
+      "id": "GW1",
+      "lat": 44.8566,
+      "latest": {
+        "RH": 88.48,
+        "T": -2.84,
+        "Tsoil": -1.83,
+        "time": "2026-12-04T21:00Z",
+        "wd": 6.62,
+        "ws": 0.55
+      },
+      "lon": 21.093031,
+      "model": {
+        "RH": 81.57,
+        "T": -1.77,
+        "ws": 2.38
+      },
+      "name": "Čardak (Gateway 1)",
+      "operational": true,
+      "series": "ts/insitu/GW1.json"
+    },
+    {
+      "id": "AQMS1",
+      "lat": 44.8566,
+      "latest": {
+        "RH": 83.47,
+        "T": -1.15,
+        "time": "2026-12-04T20:00Z",
+        "wd": null,
+        "ws": null
+      },
+      "lon": 21.093031,
+      "model": {
+        "RH": 81.06,
+        "T": -1.76,
+        "ws": 2.32
+      },
+      "name": "Čardak (AQMesh)",
+      "operational": true,
+      "series": "ts/insitu/AQMS1.json"
+    },
+    {
+      "id": "LC3",
+      "lat": 44.991,
+      "latest": {
+        "RH": 91.7,
+        "T": -2.52,
+        "Tsoil": -1.58,
+        "time": "2026-12-04T21:00Z",
+        "wd": 44.0,
+        "ws": 0.24
+      },
+      "lon": 21.019,
+      "model": {
+        "RH": 81.8,
+        "T": -1.91,
+        "ws": 2.38
+      },
+      "name": "Lugarnica Putnikovo",
+      "operational": true,
+      "series": "ts/insitu/LC3.json"
+    }
+  ],
+  "units": {
+    "P": "mm h-1",
+    "RH": "%",
+    "T": "degC",
+    "pm1": "ug m-3",
+    "pm10": "ug m-3",
+    "pm25": "ug m-3",
+    "wd": "deg (from, north-aligned with the estimated vane offset)",
+    "ws": "m s-1"
+  },
+  "updated": "2026-12-04T21:00Z"
+}

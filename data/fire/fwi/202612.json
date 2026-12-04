@@ -1,0 +1,215 @@
+{
+  "bytes": 18306120,
+  "class_thresholds": [
+    5.2,
+    11.2,
+    21.3,
+    38.0,
+    50.0
+  ],
+  "flags": {
+    "gap": [],
+    "insitu": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "provisional": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78
+    ]
+  },
+  "format": "p3-chunk-1",
+  "fwi_method": "fwi/ffmc/isi: standard daily system at 11 UTC (12 LST), held until the next update (D32; EFFIS classes apply); fwi_h/ffmc_h/isi_h: hourly FFMC (Van Wagner 1977) and its ISI/FWI; DMC/DC/BUI daily",
+  "grid": {
+    "bounds": [
+      492000.0,
+      4955000.0,
+      529000.0,
+      4990000.0
+    ],
+    "crs": "EPSG:32634",
+    "height": 35,
+    "res": 1000.0,
+    "transform": [
+      1000.0,
+      0.0,
+      492000.0,
+      0.0,
+      -1000.0,
+      4990000.0
+    ],
+    "width": 37
+  },
+  "layout": "variable blocks; each block time -> row (north to south) -> column; little-endian",
+  "sources": {
+    "confirmed": "ERA5-Land, hourly, 0.1 deg; flag provisional = false. From C3S (CDS) where archived, otherwise the Open-Meteo re-service (ERA5-Land T/Td, ERA5 0.25 deg wind and precipitation; D25, replaced when the CDS months arrive)",
+    "insitu": "flag insitu = true: forcing bias-corrected with CiROCCO station hourly means (p3.core.bias)",
+    "provisional": "ECMWF IFS open data: hours 1-6 of the latest run before each hour (IFS analysis proxy)"
+  },
+  "spinup_complete": true,
+  "time": {
+    "count": 744,
+    "start": "2026-12-01T00:00:00Z",
+    "step_hours": 1
+  },
+  "variables": [
+    {
+      "dtype": "uint8",
+      "name": "class",
+      "nodata": 255,
+      "offset": 0,
+      "scale": 1
+    },
+    {
+      "dtype": "uint16",
+      "name": "fwi",
+      "nodata": 65535,
+      "offset": 963480,
+      "scale": 0.1
+    },
+    {
+      "dtype": "uint16",
+      "name": "ffmc",
+      "nodata": 65535,
+      "offset": 2890440,
+      "scale": 0.1
+    },
+    {
+      "dtype": "uint16",
+      "name": "dmc",
+      "nodata": 65535,
+      "offset": 4817400,
+      "scale": 0.1
+    },
+    {
+      "dtype": "uint16",
+      "name": "dc",
+      "nodata": 65535,
+      "offset": 6744360,
+      "scale": 0.1
+    },
+    {
+      "dtype": "uint16",
+      "name": "isi",
+      "nodata": 65535,
+      "offset": 8671320,
+      "scale": 0.1
+    },
+    {
+      "dtype": "uint16",
+      "name": "bui",
+      "nodata": 65535,
+      "offset": 10598280,
+      "scale": 0.1
+    },
+    {
+      "dtype": "uint16",
+      "name": "fwi_h",
+      "nodata": 65535,
+      "offset": 12525240,
+      "scale": 0.1
+    },
+    {
+      "dtype": "uint16",
+      "name": "ffmc_h",
+      "nodata": 65535,
+      "offset": 14452200,
+      "scale": 0.1
+    },
+    {
+      "dtype": "uint16",
+      "name": "isi_h",
+      "nodata": 65535,
+      "offset": 16379160,
+      "scale": 0.1
+    }
+  ]
+}
