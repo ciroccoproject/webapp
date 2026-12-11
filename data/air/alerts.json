@@ -1,0 +1,30 @@
+{
+  "stations": {
+    "AQMS1": {
+      "events_7d": {
+        "pm25": [
+          {
+            "end": "2026-12-09T09:00Z",
+            "hours": 23,
+            "peak_level": 1,
+            "peak_time": "2026-12-08T11:00Z",
+            "peak_value": 32.9,
+            "start": "2026-12-08T11:00Z"
+          }
+        ]
+      },
+      "latest": "2026-12-11T21:00Z",
+      "level": 0,
+      "level_time": "2026-12-11T21:00Z",
+      "stale_hours": 1.0
+    },
+    "AQMS2": {
+      "events_7d": {},
+      "latest": "2026-08-18T03:00Z",
+      "level": null,
+      "level_time": null,
+      "stale_hours": 2779.0
+    }
+  },
+  "updated": "2026-12-11T22:00Z"
+}

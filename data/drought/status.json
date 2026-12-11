@@ -1,0 +1,105 @@
+{
+  "latest": {
+    "class": 0,
+    "date": "2026-12-08",
+    "sm_pct": 52.0,
+    "source": "ifs_analysis",
+    "spei1": 2.63,
+    "spei3": 0.42,
+    "spei6": -1.45
+  },
+  "outlook": [
+    {
+      "class": 0,
+      "date": "2026-12-09",
+      "sm_pct": 52.0,
+      "source": "forecast",
+      "spei1": 2.53,
+      "spei3": 0.53,
+      "spei6": -1.43
+    },
+    {
+      "class": 0,
+      "date": "2026-12-10",
+      "sm_pct": 52.0,
+      "source": "forecast",
+      "spei1": 2.46,
+      "spei3": 0.66,
+      "spei6": -1.49
+    },
+    {
+      "class": 0,
+      "date": "2026-12-11",
+      "sm_pct": 55.0,
+      "source": "forecast",
+      "spei1": 2.48,
+      "spei3": 0.81,
+      "spei6": -1.45
+    },
+    {
+      "class": 0,
+      "date": "2026-12-12",
+      "sm_pct": 56.0,
+      "source": "forecast",
+      "spei1": 2.43,
+      "spei3": 0.85,
+      "spei6": -1.46
+    },
+    {
+      "class": 0,
+      "date": "2026-12-13",
+      "sm_pct": 54.0,
+      "source": "forecast",
+      "spei1": 2.37,
+      "spei3": 0.88,
+      "spei6": -1.49
+    },
+    {
+      "class": 0,
+      "date": "2026-12-14",
+      "sm_pct": 53.0,
+      "source": "forecast",
+      "spei1": 2.49,
+      "spei3": 1.0,
+      "spei6": -1.48
+    },
+    {
+      "class": 0,
+      "date": "2026-12-15",
+      "sm_pct": 55.0,
+      "source": "forecast",
+      "spei1": 2.47,
+      "spei3": 1.03,
+      "spei6": -1.47
+    },
+    {
+      "class": 0,
+      "date": "2026-12-16",
+      "sm_pct": 54.0,
+      "source": "forecast",
+      "spei1": 2.23,
+      "spei3": 1.06,
+      "spei6": -1.47
+    },
+    {
+      "class": 0,
+      "date": "2026-12-17",
+      "sm_pct": 52.0,
+      "source": "forecast",
+      "spei1": 2.09,
+      "spei3": 1.1,
+      "spei6": -1.47
+    },
+    {
+      "class": 0,
+      "date": "2026-12-18",
+      "sm_pct": 52.0,
+      "source": "forecast",
+      "spei1": 1.25,
+      "spei3": 1.08,
+      "spei6": -1.47
+    }
+  ],
+  "outlook_max_class": 0,
+  "run_time": "20261211T13"
+}
