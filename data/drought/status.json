@@ -1,0 +1,105 @@
+{
+  "latest": {
+    "class": 0,
+    "date": "2026-12-30",
+    "sm_pct": 60.0,
+    "source": "ifs_analysis",
+    "spei1": -0.71,
+    "spei3": 1.12,
+    "spei6": -1.37
+  },
+  "outlook": [
+    {
+      "class": 0,
+      "date": "2026-12-31",
+      "sm_pct": 60.0,
+      "source": "forecast",
+      "spei1": -0.76,
+      "spei3": 1.11,
+      "spei6": -1.57
+    },
+    {
+      "class": 0,
+      "date": "2027-01-01",
+      "sm_pct": 60.0,
+      "source": "forecast",
+      "spei1": -0.55,
+      "spei3": 1.19,
+      "spei6": -1.53
+    },
+    {
+      "class": 0,
+      "date": "2027-01-02",
+      "sm_pct": 60.0,
+      "source": "forecast",
+      "spei1": -0.58,
+      "spei3": 1.18,
+      "spei6": -1.53
+    },
+    {
+      "class": 0,
+      "date": "2027-01-03",
+      "sm_pct": 60.0,
+      "source": "forecast",
+      "spei1": -0.44,
+      "spei3": 1.23,
+      "spei6": -1.51
+    },
+    {
+      "class": 0,
+      "date": "2027-01-04",
+      "sm_pct": 60.0,
+      "source": "forecast",
+      "spei1": -0.14,
+      "spei3": 1.33,
+      "spei6": -1.45
+    },
+    {
+      "class": 0,
+      "date": "2027-01-05",
+      "sm_pct": 60.0,
+      "source": "forecast",
+      "spei1": -0.11,
+      "spei3": 1.35,
+      "spei6": -1.45
+    },
+    {
+      "class": 0,
+      "date": "2027-01-06",
+      "sm_pct": 59.0,
+      "source": "forecast",
+      "spei1": -0.1,
+      "spei3": 1.38,
+      "spei6": -1.47
+    },
+    {
+      "class": 0,
+      "date": "2027-01-07",
+      "sm_pct": 59.0,
+      "source": "forecast",
+      "spei1": -0.14,
+      "spei3": 1.41,
+      "spei6": -1.46
+    },
+    {
+      "class": 0,
+      "date": "2027-01-08",
+      "sm_pct": 59.0,
+      "source": "forecast",
+      "spei1": -0.18,
+      "spei3": 1.41,
+      "spei6": -1.46
+    },
+    {
+      "class": 0,
+      "date": "2027-01-09",
+      "sm_pct": 58.0,
+      "source": "forecast",
+      "spei1": -0.38,
+      "spei3": 1.42,
+      "spei6": -1.47
+    }
+  ],
+  "outlook_max_class": 0,
+  "run_time": "20261231T15"
+}
